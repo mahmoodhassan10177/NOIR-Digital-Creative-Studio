@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0d12">
+<title>NOIR — Digital Creative Studio</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap');
+:root{--bg:#0b0d12;--panel:#12151d;--text:#f3f3ef;--muted:#9b9da7;--lime:#c7f36b;--line:#282c36}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Manrope,Arial,sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(1180px,calc(100% - 48px));margin:auto}
+nav{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.logo{font-size:22px;font-weight:800;letter-spacing:-1.5px}.logo span{color:var(--lime)}.navlinks{display:flex;gap:34px;color:#c3c4cb;font-size:13px}.navlinks a:hover{color:var(--lime)}.nav-cta,.button{border:1px solid #4c515c;padding:12px 17px;border-radius:4px;font-size:12px;font-weight:700;letter-spacing:.04em;transition:.25s}.nav-cta:hover,.button:hover{background:var(--lime);border-color:var(--lime);color:#111}
+.hero{padding:105px 0 90px;position:relative;overflow:hidden}.eyebrow{font:11px 'DM Mono',monospace;color:var(--lime);letter-spacing:.17em;text-transform:uppercase;display:flex;align-items:center;gap:10px}.eyebrow:before{content:"";width:25px;height:1px;background:var(--lime)}h1{font-size:clamp(58px,9vw,118px);line-height:.94;letter-spacing:-.085em;margin:28px 0 26px;max-width:950px}h1 em{font-style:normal;color:var(--lime)}.hero-bottom{display:flex;justify-content:space-between;align-items:end;gap:35px}.hero-copy{max-width:390px;color:var(--muted);font-size:15px;line-height:1.8}.hero-actions{display:flex;gap:12px;align-items:center}.button.primary{background:var(--lime);color:#10120c;border-color:var(--lime)}.button.primary:hover{background:#d8ff91}.orb{position:absolute;width:420px;height:420px;border-radius:50%;right:-90px;top:65px;background:radial-gradient(circle at 35% 30%,#d9ff8a 0,#83a83e 13%,#29361e 38%,#11170e 62%,transparent 72%);filter:blur(1px);opacity:.55;z-index:-1;animation:float 7s ease-in-out infinite}.orb:after{content:"";position:absolute;inset:22%;border:1px solid #d5ff8b66;border-radius:50%;transform:rotateX(70deg) rotateZ(-25deg) scale(1.5)}@keyframes float{50%{transform:translateY(-18px) scale(1.04)}}
+.marquee{border-block:1px solid var(--line);padding:18px 0;overflow:hidden;color:#777b86;font:11px 'DM Mono',monospace;letter-spacing:.14em;white-space:nowrap}.marquee div{animation:scroll 25s linear infinite;width:max-content}.marquee span{margin:0 30px}.marquee b{color:var(--lime);font-weight:400}@keyframes scroll{to{transform:translateX(-50%)}}
+section{padding:100px 0}.section-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:36px}.section-head h2{font-size:clamp(34px,5vw,58px);letter-spacing:-.07em;margin:14px 0 0}.section-head p{color:var(--muted);font-size:13px;max-width:250px;line-height:1.7}.work-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:18px}.project{background:var(--panel);border:1px solid var(--line);min-height:330px;position:relative;overflow:hidden;padding:25px;display:flex;flex-direction:column;justify-content:space-between}.project.large{min-height:510px;grid-row:span 2}.project-top,.project-foot{display:flex;justify-content:space-between;align-items:center;position:relative;z-index:2}.tag{font:10px 'DM Mono',monospace;color:#aeb1bc;border:1px solid #444956;padding:7px 9px}.project h3{font-size:28px;letter-spacing:-1.5px;margin:0}.project small{color:var(--muted);font-size:12px}.art{position:absolute;inset:18% 8% 18%;display:grid;place-items:center;transition:transform .6s}.project:hover .art{transform:scale(1.05) rotate(-2deg)}.art-one{background:linear-gradient(135deg,#e7a9ff,#7954e8 55%,#27204b);clip-path:polygon(50% 0,100% 25%,83% 100%,10% 82%,0 25%);width:70%;height:65%;filter:drop-shadow(0 20px 35px #0008)}.art-one:after{content:"FORM / 01";font:700 clamp(20px,3vw,38px) Manrope;color:#241a38;letter-spacing:-3px;transform:rotate(-14deg)}.art-two{width:220px;height:220px;border-radius:50%;background:repeating-conic-gradient(from 15deg,#c7f36b 0 8deg,#1a2113 8deg 16deg);box-shadow:0 0 80px #a8df5a33}.art-three{width:78%;height:65%;background:linear-gradient(120deg,#ffb27a,#e85b43);transform:skew(-12deg);display:grid;place-items:center}.art-three:after{content:"GOOD\nENERGY";white-space:pre;text-align:center;font-size:clamp(25px,4vw,48px);font-weight:800;line-height:.9;letter-spacing:-4px;color:#53291e}
+.services{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)}.service{padding:27px 25px 20px 0;border-bottom:1px solid var(--line)}.service+.service{padding-left:25px;border-left:1px solid var(--line)}.num{font:11px 'DM Mono';color:var(--lime)}.service h3{font-size:21px;margin:30px 0 12px;letter-spacing:-.7px}.service p{font-size:13px;line-height:1.8;color:var(--muted);max-width:280px}
+.cta{background:var(--lime);color:#10120c;padding:70px;display:flex;justify-content:space-between;align-items:end;gap:25px}.cta h2{font-size:clamp(42px,7vw,78px);letter-spacing:-.08em;line-height:.95;margin:18px 0 0;max-width:700px}.cta .eyebrow{color:#34431d}.cta .eyebrow:before{background:#34431d}.cta .button{border-color:#283518;background:#10120c;color:var(--lime);white-space:nowrap}.cta .button:hover{background:#283518}
+footer{padding:35px 0;color:#858894;font:11px 'DM Mono',monospace;display:flex;justify-content:space-between;gap:20px}footer strong{color:var(--text)}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}.reveal.visible{opacity:1;transform:none}
+@media(max-width:760px){.wrap{width:min(100% - 32px,1180px)}nav{height:70px}.navlinks{display:none}.hero{padding:80px 0 70px}.orb{width:280px;height:280px;right:-140px;top:35px;opacity:.35}.hero-bottom{align-items:start;flex-direction:column}.work-grid{grid-template-columns:1fr}.project.large{grid-row:auto;min-height:390px}.project{min-height:300px}.services{grid-template-columns:1fr}.service,.service+.service{padding:24px 0;border-left:0}.service h3{margin:16px 0 8px}.cta{padding:38px 25px;align-items:start;flex-direction:column}.section-head{align-items:start;flex-direction:column;gap:10px}section{padding:72px 0}footer{flex-direction:column}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><a class="logo" href="#">NOIR<span>.</span></a><div class="navlinks"><a href="#work">Work</a><a href="#services">Services</a><a href="#about">About</a></div><a class="nav-cta" href="#contact">LET'S TALK ↗</a></nav>
+<main>
+<section class="hero">
+<div class="orb"></div><div class="eyebrow">Independent digital studio · Est. 2026</div>
+<h1>Make it<br>matter<span>.</span> <em>Make it</em><br><em>memorable.</em></h1>
+<div class="hero-bottom"><p class="hero-copy">We turn sharp ideas into distinctive digital experiences. Strategy, design, and technology — working as one.</p><div class="hero-actions"><a class="button primary" href="#work">EXPLORE OUR WORK ↗</a><a class="button" href="#services">WHAT WE DO</a></div></div>
+</section>
+<div class="marquee"><div><span>DESIGN WITH INTENTION</span><b>✳</b><span>BUILD WITH PURPOSE</span><b>✳</b><span>STAY CURIOUS</span><b>✳</b><span>DESIGN WITH INTENTION</span><b>✳</b><span>BUILD WITH PURPOSE</span><b>✳</b><span>STAY CURIOUS</span><b>✳</b></div></div>
+<section id="work">
+<div class="section-head reveal"><div><div class="eyebrow">Selected projects / 01—03</div><h2>Ideas, made real.</h2></div><p>A little collection of big thinking, crafted into things you can see and feel.</p></div>
+<div class="work-grid">
+<article class="project large reveal"><div class="project-top"><span class="tag">BRAND IDENTITY</span><span class="tag">2026</span></div><div class="art"><div class="art-one"></div></div><div class="project-foot"><div><h3>FORM Studio</h3><small>Identity · Art Direction</small></div><span>↗</span></div></article>
+<article class="project reveal"><div class="project-top"><span class="tag">DIGITAL EXPERIENCE</span><span class="tag">2026</span></div><div class="art"><div class="art-two"></div></div><div class="project-foot"><div><h3>Orbit Finance</h3><small>Product Design · Web</small></div><span>↗</span></div></article>
+<article class="project reveal"><div class="project-top"><span class="tag">CAMPAIGN</span><span class="tag">2025</span></div><div class="art"><div class="art-three"></div></div><div class="project-foot"><div><h3>Good Energy</h3><small>Art Direction · Digital</small></div><span>↗</span></div></article>
+</div>
+</section>
+<section id="services">
+<div class="section-head reveal"><div><div class="eyebrow">What we bring</div><h2>Small team.<br>Big picture.</h2></div><p>From the first sketch to the final pixel, every detail has a reason to exist.</p></div>
+<div class="services">
+<div class="service reveal"><span class="num">01 / THINK</span><h3>Strategy & Identity</h3><p>Brand positioning, visual systems, naming, and a clear point of view that gives your brand a pulse.</p></div>
+<div class="service reveal"><span class="num">02 / DESIGN</span><h3>Digital Design</h3><p>Websites and product interfaces that feel effortless, look distinctive, and put people first.</p></div>
+<div class="service reveal"><span class="num">03 / BUILD</span><h3>Development</h3><p>Fast, responsive, accessible websites built with care — and made to work beautifully everywhere.</p></div>
+</div>
+</section>
+<section id="about"><div class="cta reveal"><div><div class="eyebrow">Have a good one in mind?</div><h2>Let's make<br>something matter.</h2></div><a class="button" href="mailto:hello@noirstudio.example">START A PROJECT ↗</a></div></section>
+</main>
+<footer><span>© 2026 <strong>NOIR STUDIO</strong>. MADE WITH INTENTION.</span><span>INDEPENDENT BY NATURE · DIGITAL BY DESIGN</span><a href="#">BACK TO TOP ↑</a></footer>
+</div>
+<script>
+const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+</script>
+</body>
+</html>
