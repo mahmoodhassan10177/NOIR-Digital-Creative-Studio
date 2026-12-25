@@ -32,19 +32,19 @@ No installation or dependencies required.
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/your-username/noir-studio-website.git
+   git clone https://github.com/mahmoodhassan10177/NOIR-Digital-Creative-Studio.git
    ```
 
 2. Open the project folder.
 
-3. Open `noir-studio-website.html` in your browser.
+3. Open `index.html` in your browser.
 
 ## 📁 Project Structure
 
 ```text
-noir-studio-website/
+NOIR-Digital-Creative-Studio/
 │
-├── noir-studio-website.html
+├── index.html
 └── README.md
 ```
 
