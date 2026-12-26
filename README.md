@@ -1,4 +1,3 @@
-
 # NOIR — Digital Creative Studio
 
 A modern, responsive landing page concept for a fictional independent digital creative studio. Built with pure HTML, CSS, and JavaScript.
